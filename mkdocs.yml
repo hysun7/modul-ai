@@ -55,6 +55,6 @@ nav:
   - "Modul 06: Stratified K-Fold Cross Validation dengan Support Vector Machine (SVM)": modul06.md
   - "Modul 07: Stratified K-Fold Cross Validation dengan Neural Network (MLP)": modul07.md
   - "Modul 08: Dasar Pengolahan dan Preprocessing Citra": modul08.md
-  #- "Modul 09: Pengolahan Citra Digital": modul09.md
+  - "Modul 09: Klasifikasi Citra Menggunakan Convolutional Neural Network (CNN)": modul09.md
   #- "Modul 10: Klasifikasi Citra dengan VGG16 dan 5-Fold Cross Validation": modul10.md
   #- "Modul 11: Membangun chatbot sederhana": modul11.md
