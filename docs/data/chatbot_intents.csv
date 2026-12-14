@@ -1,0 +1,73 @@
+text,intent
+halo,salam
+halo semuanya,salam
+"hai, apa kabar",salam
+selamat pagi,salam
+selamat siang,salam
+selamat sore,salam
+hai chatbot,salam
+halo asisten,salam
+pagi kak,salam
+siang kak,salam
+halo apa kabar,salam
+hai selamat pagi,salam
+kapan jadwal praktikum,jadwal
+jadwal praktikum minggu ini kapan,jadwal
+jam berapa praktikum dimulai,jadwal
+kapan kelas praktikum mulai,jadwal
+hari apa praktikum dilaksanakan,jadwal
+info jadwal kelas praktikum,jadwal
+praktikum mulai jam berapa,jadwal
+saya ingin tahu jadwal praktikum,jadwal
+jadwal lab minggu ini,jadwal
+di mana lihat jadwal praktikum,jadwal
+apakah jadwal praktikum berubah,jadwal
+kapan sesi praktikum berlangsung,jadwal
+di mana dataset praktikum,dataset
+bagaimana cara unduh dataset,dataset
+link download dataset ada di mana,dataset
+saya perlu file dataset,dataset
+cara upload dataset ke colab,dataset
+dataset praktikum tersedia di mana,dataset
+saya tidak menemukan file csv dataset,dataset
+bagaimana mendapatkan data latihan,dataset
+file dataset untuk modul ada di mana,dataset
+boleh minta link dataset,dataset
+cara mengunduh data praktikum,dataset
+di mana letak file dataset,dataset
+colab saya error,kendala_colab
+google colab tidak bisa dijalankan,kendala_colab
+runtime colab terputus,kendala_colab
+kenapa kode di colab error,kendala_colab
+notebook colab tidak jalan,kendala_colab
+bagaimana mengatasi error runtime,kendala_colab
+colab gagal menjalankan cell,kendala_colab
+runtime saya disconnect,kendala_colab
+kode error saat dijalankan,kendala_colab
+kenapa muncul error di notebook,kendala_colab
+runtime colab tidak tersambung,kendala_colab
+bantuan error google colab,kendala_colab
+bagaimana cara kumpul tugas,pengumpulan
+tugas praktikum dikumpulkan di mana,pengumpulan
+cara unggah notebook tugas,pengumpulan
+deadline pengumpulan tugas kapan,pengumpulan
+format nama file pengumpulan tugas,pengumpulan
+saya mau submit tugas,pengumpulan
+link pengumpulan tugas praktikum,pengumpulan
+cara mengumpulkan file ipynb,pengumpulan
+apakah tugas dikumpulkan di lms,pengumpulan
+notebook latihan dikumpulkan ke mana,pengumpulan
+bagaimana format pengumpulan notebook,pengumpulan
+di mana upload tugas praktikum,pengumpulan
+terima kasih,penutup
+makasih kak,penutup
+sampai jumpa,penutup
+sudah cukup terima kasih,penutup
+oke terima kasih atas bantuannya,penutup
+makasih banyak,penutup
+baik sampai jumpa lagi,penutup
+thanks sudah membantu,penutup
+selamat tinggal,penutup
+terima kasih banyak,penutup
+cukup sekian makasih,penutup
+sampai bertemu lagi,penutup
