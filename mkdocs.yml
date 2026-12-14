@@ -57,4 +57,4 @@ nav:
   - "Modul 08: Dasar Pengolahan dan Preprocessing Citra": modul08.md
   - "Modul 09: Klasifikasi Citra Menggunakan Convolutional Neural Network (CNN)": modul09.md
   - "Modul 10: Klasifikasi Citra Menggunakan Transfer Learning VGG16 dan Stratified K-Fold Cross Validation": modul10.md
-  #- "Modul 11: Membangun chatbot sederhana": modul11.md
+  - "Modul 11: Membangun chatbot sederhana": modul11.md
